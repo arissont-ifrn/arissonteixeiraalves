@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Perfil Profissional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <div class="logo">Arisson<span>.dev</span></div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Sobre Mim</a></li>
+          <li><a href="experiencias.html">Experiências & Competências</a></li>
+          <li><a href="contato.html" class="ativo">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="secao-card">
+      <h1>Entre em Contato</h1>
+      <p class="subtitulo">Disponível para oportunidades profissionais, parcerias e projetos.</p>
+      <p>Preencha o formulário abaixo para enviar uma mensagem diretamente.</p>
+
+      <form action="#" method="post" onsubmit="alert('Mensagem enviada com sucesso! (Simulação visual)'); return false;">
+        <div class="form-grupo">
+          <label for="nome">Nome Completo *</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome ou da sua empresa" required>
+        </div>
+
+        <div class="form-grupo">
+          <label for="email">E-mail Profissional *</label>
+          <input type="email" id="email" name="email" placeholder="exemplo@empresa.com" required>
+        </div>
+
+        <div class="form-grupo">
+          <label for="assunto">Motivo do Contato</label>
+          <select id="assunto" name="assunto">
+            <option value="oportunidade">Oportunidade de Emprego / Estágio</option>
+            <option value="projeto">Proposta de Projeto / Freelance</option>
+            <option value="networking">Networking / Outros Assuntos</option>
+          </select>
+        </div>
+
+        <div class="form-grupo">
+          <label for="mensagem">Mensagem *</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn">Enviar Mensagem</button>
+      </form>
+    </section>
+
+    <section class="secao-card">
+      <h2>Outros Canais Profissionais</h2>
+      <p><strong>E-mail:</strong> arissonteixeiraalves10@gmail.com</p>
+      <p><strong>LinkedIn:</strong> linkedin.com/in/arisson-teixeira-alves</p>
+      <p><strong>GitHub:</strong> github.com/arissont-if</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Arisson Teixeira Alves — Projeto Interdisciplinar de Autoria Web e Língua Portuguesa.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
